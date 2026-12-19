@@ -1,0 +1,83 @@
+
+======================================================================
+Step 1: Reading all images
+======================================================================
+Images found: 24407
+
+Images per original folder and class:
+class_code        LP    PO    CR    ND
+original_split                        
+training        4962  4108  2893  3900
+validation      1908  1580  1113  1500
+testing          765   632   446   600
+
+Files whose name ends with ' - Copia' (Italian for 'copy'): 30
+
+======================================================================
+Step 2: Image sizes and color modes
+======================================================================
+ width  height mode  n_images
+   227     227    L     24407
+
+======================================================================
+Step 3: Exact duplicates (same MD5 hash)
+======================================================================
+Unique images: 21964
+Extra copies:  2443
+Duplicate groups (one image stored 2+ times): 2443
+
+Where the copies are:
+original_splits
+testing+training    2443
+
+Groups with conflicting class labels: 0
+Groups where all copies have the same filename: 2443 of 2443
+
+Original testing images that also exist in training:   2443 of 2443
+Original testing images that also exist in validation: 0 of 2443
+Original validation images that also exist in training: 0 of 6101
+
+Images left after removing duplicates: 21964
+
+======================================================================
+Step 4: Do the original folders share radiographs?
+======================================================================
+Distinct radiographs in the whole dataset: 29
+Radiographs with at least one patch in training  : 29
+Radiographs with at least one patch in validation: 27
+Radiographs with at least one patch in testing   : 28
+Radiographs shared by training and validation: 27
+Radiographs shared by training and testing: 28
+Radiographs shared by validation and testing: 27
+
+======================================================================
+Step 5a: Radiograph-level split (RIAWELC-RS assignment)
+======================================================================
+class_code          LP    PO    CR    ND  total
+split_radiograph                               
+train             4684  3761  3043  4175  15663
+val               1577   790   521   684   3572
+test               609  1137   442   541   2729
+
+OK: counts match the RIAWELC-RS README exactly.
+OK: every radiograph is in exactly one split.
+
+======================================================================
+Step 5b: Random patch-level split (same class counts)
+======================================================================
+class_code     LP    PO    CR    ND  total
+split_patch                               
+train        4684  3761  3043  4175  15663
+val          1577   790   521   684   3572
+test          609  1137   442   541   2729
+
+In this split, 28 of the 28 test radiographs also have patches in train.
+
+======================================================================
+Step 6: Saving outputs
+======================================================================
+Saved data/image_list.csv (21964 rows)
+Saved summary tables to data/audit_tables/
+Saved data/riawelc_clean.zip (441 MB, 21964 images)
+
+Done.

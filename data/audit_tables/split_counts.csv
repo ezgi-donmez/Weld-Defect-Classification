@@ -1,0 +1,7 @@
+,split_radiograph,LP,PO,CR,ND,total
+radiograph_level,train,4684,3761,3043,4175,15663
+radiograph_level,val,1577,790,521,684,3572
+radiograph_level,test,609,1137,442,541,2729
+patch_level,train,4684,3761,3043,4175,15663
+patch_level,val,1577,790,521,684,3572
+patch_level,test,609,1137,442,541,2729
