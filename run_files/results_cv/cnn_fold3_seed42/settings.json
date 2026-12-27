@@ -1,0 +1,11 @@
+{
+  "name": "cnn",
+  "model": "cnn",
+  "standardize": false,
+  "fold": 3,
+  "seed": 42,
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.6976954906134347,
+  "epochs_trained": 19,
+  "minutes": 7.1
+}

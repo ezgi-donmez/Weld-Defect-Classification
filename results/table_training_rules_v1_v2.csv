@@ -1,0 +1,9 @@
+run,training rules,best val macro-F1,test macro-F1,epochs trained,best epoch
+cnn_radiograph_seed42,"v1: 25 epochs, no scheduler",0.855,0.745,25,22
+cnn_radiograph_seed42,"v2: 50 epochs, scheduler",0.824,0.758,29,22
+resnet18_radiograph_seed42,"v1: 25 epochs, no scheduler",0.921,0.77,9,4
+resnet18_radiograph_seed42,"v2: 50 epochs, scheduler",0.913,0.795,20,13
+cnn_patch_seed42,"v1: 25 epochs, no scheduler",0.952,0.953,25,24
+cnn_patch_seed42,"v2: 50 epochs, scheduler",0.99,0.991,50,45
+resnet18_patch_seed42,"v1: 25 epochs, no scheduler",0.998,0.999,20,15
+resnet18_patch_seed42,"v2: 50 epochs, scheduler",0.998,0.999,16,9

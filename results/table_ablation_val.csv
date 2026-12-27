@@ -1,0 +1,6 @@
+configuration,split,seeds,macro_f1,accuracy,f1_CR,f1_LP,missed_defect_rate
+ResNet18 pretrained,radiograph,3,0.938 ± 0.025,0.949 ± 0.016,0.839 ± 0.087,0.950 ± 0.016,0.007 ± 0.001
+ResNet18 pretrained + CLAHE,radiograph,3,0.940 ± 0.013,0.948 ± 0.013,0.864 ± 0.030,0.951 ± 0.016,0.010 ± 0.006
+ResNet18 pretrained + augmentation,radiograph,3,0.931 ± 0.012,0.942 ± 0.013,0.832 ± 0.026,0.943 ± 0.014,0.008 ± 0.002
+"ResNet18 pretrained + CLAHE, augmentation",radiograph,3,0.935 ± 0.005,0.947 ± 0.003,0.818 ± 0.026,0.947 ± 0.006,0.003 ± 0.003
+ResNet18 pretrained + class weights,radiograph,3,0.929 ± 0.026,0.941 ± 0.017,0.827 ± 0.093,0.944 ± 0.021,0.009 ± 0.002

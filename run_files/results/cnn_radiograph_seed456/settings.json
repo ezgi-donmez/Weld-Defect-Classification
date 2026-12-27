@@ -1,0 +1,23 @@
+{
+  "model": "cnn",
+  "split": "radiograph",
+  "clahe": false,
+  "augment": false,
+  "seed": 456,
+  "run_name": "cnn_radiograph_seed456",
+  "best_epoch": 22,
+  "best_val_macro_f1": 0.8359175768789686,
+  "epochs_trained": 29,
+  "minutes": 12.3,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 7,
+  "lr_patience": 2,
+  "weight_decay": 0.0001,
+  "class_weights": false,
+  "freeze_backbone": false,
+  "lr_cnn": 0.001,
+  "head_epochs": 2,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0001
+}

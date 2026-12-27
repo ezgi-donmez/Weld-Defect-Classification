@@ -1,0 +1,12 @@
+work,evaluation,accuracy,macro-F1,F1 CR,F1 LP,F1 ND,F1 PO
+Perri et al. 2023 (WelDeNet),original split (test = copies of training images),0.995,-,-,-,-,-
+Totino et al. 2023 (customized SqueezeNet),original split,> 0.93,-,-,-,-,-
+Palma-Ramírez et al. 2024 (ResNet50),400 held-out patches from the same pool,0.9875,-,-,-,-,-
+Ngo Thi Hoa et al. 2025 (Weld-CNN),original 65/25/10 split,0.9983,-,-,-,-,-
+López et al. 2025 (WeldVGG),"original 2,443-image test set",-,0.9987,-,-,-,-
+RIAWELC-RS (EfficientNet-B0),radiograph split (same test set as ours),0.8186,-,0.59,0.49,0.99,0.99
+Ours: Small CNN,"patch split, mean ± std over 3 seeds",0.994 ± 0.002,0.993 ± 0.002,0.99,0.99,1.00,0.99
+Ours: ResNet18 pretrained,"patch split, mean ± std over 3 seeds",0.998 ± 0.001,0.998 ± 0.002,1.00,1.00,1.00,1.00
+Ours: Small CNN,"radiograph split, mean ± std over 3 seeds",0.812 ± 0.007,0.765 ± 0.007,0.50,0.66,0.96,0.94
+Ours: ResNet18 pretrained,"radiograph split, mean ± std over 3 seeds",0.822 ± 0.017,0.768 ± 0.023,0.56,0.57,0.97,0.98
+Ours: ResNet18 pretrained + fine-tune lr 1e-03,"radiograph split, mean ± std over 3 seeds",0.830 ± 0.029,0.777 ± 0.042,0.59,0.61,0.94,0.98

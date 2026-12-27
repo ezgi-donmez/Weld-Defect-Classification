@@ -1,0 +1,7 @@
+configuration,compared with,split,subset,metric,seeds,mean difference,95% CI,seeds better
+ResNet18 pretrained + fine-tune lr 1e-03,ResNet18 pretrained,radiograph,val,macro_f1,3,0.0327,"[-0.034, +0.099]",3/3
+ResNet18 pretrained + fine-tune lr 1e-05,ResNet18 pretrained,radiograph,val,macro_f1,3,-0.0442,"[-0.126, +0.038]",0/3
+ResNet18 pretrained + frozen backbone,ResNet18 pretrained,radiograph,val,macro_f1,3,-0.1453,"[-0.221, -0.070]",0/3
+ResNet18 pretrained + fine-tune lr 1e-03,ResNet18 pretrained,radiograph,test,macro_f1,3,0.0089,"[-0.153, +0.171]",2/3
+ResNet18 pretrained + fine-tune lr 1e-05,ResNet18 pretrained,radiograph,test,macro_f1,3,-0.0218,"[-0.063, +0.019]",0/3
+ResNet18 pretrained + frozen backbone,ResNet18 pretrained,radiograph,test,macro_f1,3,-0.0629,"[-0.102, -0.024]",0/3

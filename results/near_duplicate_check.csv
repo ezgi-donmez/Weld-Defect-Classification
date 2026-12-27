@@ -1,0 +1,3 @@
+split,test images,median max correlation,share > 0.9,share > 0.95,share > 0.99
+radiograph,2729,0.802,0.2422,0.1195,0.0
+patch,2729,0.886,0.4599,0.2906,0.1158

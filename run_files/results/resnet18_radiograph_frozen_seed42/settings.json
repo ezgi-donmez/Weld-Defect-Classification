@@ -1,0 +1,23 @@
+{
+  "model": "resnet18",
+  "split": "radiograph",
+  "clahe": false,
+  "augment": false,
+  "seed": 42,
+  "freeze_backbone": true,
+  "run_name": "resnet18_radiograph_frozen_seed42",
+  "best_epoch": 18,
+  "best_val_macro_f1": 0.7980300175267175,
+  "epochs_trained": 25,
+  "minutes": 8.5,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "patience": 7,
+  "lr_patience": 2,
+  "weight_decay": 0.0001,
+  "class_weights": false,
+  "lr_cnn": 0.001,
+  "head_epochs": 2,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0001
+}

@@ -1,0 +1,109 @@
+config,configuration,seed,change,factor,macro_f1,missed_defect_rate
+resnet18_radiograph,ResNet18 pretrained,123,brightness,0.7,0.8090945203768121,0.03016453382084095
+resnet18_radiograph,ResNet18 pretrained,123,brightness,0.85,0.7851119432194311,0.024680073126142597
+resnet18_radiograph,ResNet18 pretrained,123,brightness,1.0,0.7576745415588937,0.022394881170018283
+resnet18_radiograph,ResNet18 pretrained,123,brightness,1.15,0.6868606638227617,0.04616087751371115
+resnet18_radiograph,ResNet18 pretrained,123,brightness,1.3,0.6220983105107287,0.09734917733089579
+resnet18_radiograph,ResNet18 pretrained,123,contrast,0.7,0.7329500031726318,0.03153564899451554
+resnet18_radiograph,ResNet18 pretrained,123,contrast,0.85,0.7452032094411175,0.029250457038391225
+resnet18_radiograph,ResNet18 pretrained,123,contrast,1.15,0.7517881107146793,0.022851919561243144
+resnet18_radiograph,ResNet18 pretrained,123,contrast,1.3,0.7446675154242243,0.018738574040219377
+resnet18_radiograph,ResNet18 pretrained,42,brightness,0.7,0.8284244903399517,0.03016453382084095
+resnet18_radiograph,ResNet18 pretrained,42,brightness,0.85,0.8247654081005243,0.021937842778793418
+resnet18_radiograph,ResNet18 pretrained,42,brightness,1.0,0.7950601449801571,0.015082266910420476
+resnet18_radiograph,ResNet18 pretrained,42,brightness,1.15,0.748019765274271,0.024223034734917732
+resnet18_radiograph,ResNet18 pretrained,42,brightness,1.3,0.715132527848045,0.05758683729433273
+resnet18_radiograph,ResNet18 pretrained,42,contrast,0.7,0.8113437888357604,0.016453382084095063
+resnet18_radiograph,ResNet18 pretrained,42,contrast,0.85,0.8009683178820179,0.015996343692870202
+resnet18_radiograph,ResNet18 pretrained,42,contrast,1.15,0.7853638510538502,0.01416819012797075
+resnet18_radiograph,ResNet18 pretrained,42,contrast,1.3,0.7742377443167662,0.013711151736745886
+resnet18_radiograph,ResNet18 pretrained,456,brightness,0.7,0.8110831724233066,0.016910420475319928
+resnet18_radiograph,ResNet18 pretrained,456,brightness,0.85,0.8081046505517945,0.011882998171846435
+resnet18_radiograph,ResNet18 pretrained,456,brightness,1.0,0.7520448937938798,0.012340036563071298
+resnet18_radiograph,ResNet18 pretrained,456,brightness,1.15,0.6716157227914221,0.033820840950639856
+resnet18_radiograph,ResNet18 pretrained,456,brightness,1.3,0.6151636889270596,0.08226691042047532
+resnet18_radiograph,ResNet18 pretrained,456,contrast,0.7,0.7569622214983682,0.02330895795246801
+resnet18_radiograph,ResNet18 pretrained,456,contrast,0.85,0.7678851396977957,0.014625228519195612
+resnet18_radiograph,ResNet18 pretrained,456,contrast,1.15,0.7385406040551705,0.009140767824497258
+resnet18_radiograph,ResNet18 pretrained,456,contrast,1.3,0.7348531731209201,0.006398537477148081
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,brightness,0.7,0.8310705844030662,0.013254113345521023
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,brightness,0.85,0.7624799016147816,0.016453382084095063
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,brightness,1.0,0.687587869066717,0.022394881170018283
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,brightness,1.15,0.6220712523771625,0.050274223034734916
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,brightness,1.3,0.6055685510480531,0.09689213893967093
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,contrast,0.7,0.7010503501715553,0.034277879341864714
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,contrast,0.85,0.6951690871988464,0.027879341864716637
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,contrast,1.15,0.6851551423983986,0.018738574040219377
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,123,contrast,1.3,0.674989666631159,0.015996343692870202
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,brightness,0.7,0.7579895937573242,0.019195612431444242
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,brightness,0.85,0.7170328037725383,0.011425959780621572
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,brightness,1.0,0.6722960865363732,0.008226691042047532
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,brightness,1.15,0.6201307594761895,0.028793418647166363
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,brightness,1.3,0.5803034915119687,0.0872943327239488
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,contrast,0.7,0.6932366717646515,0.015539305301645339
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,contrast,0.85,0.6782086247451204,0.010054844606946984
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,contrast,1.15,0.6651931774545558,0.005027422303473492
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,42,contrast,1.3,0.6583382923779476,0.0031992687385740404
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,brightness,0.7,0.8260158277626803,0.019652650822669104
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,brightness,0.85,0.8008461389795423,0.026508226691042046
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,brightness,1.0,0.7459165670071747,0.04296160877513711
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,brightness,1.15,0.6715417790951965,0.07815356489945155
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,brightness,1.3,0.5941417978591153,0.1540219378427788
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,contrast,0.7,0.749937272321921,0.05210237659963437
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,contrast,0.85,0.7520397875624423,0.048446069469835464
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,contrast,1.15,0.7354087140732453,0.03930530164533821
+resnet18_radiograph_clahe,ResNet18 pretrained + CLAHE,456,contrast,1.3,0.7278900577367166,0.040676416819012795
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,brightness,0.7,0.8049410298382771,0.004570383912248629
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,brightness,0.85,0.8091285015070464,0.010511882998171846
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,brightness,1.0,0.7979608665760729,0.016910420475319928
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,brightness,1.15,0.7814910132730882,0.013254113345521023
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,brightness,1.3,0.7080609333375603,0.04616087751371115
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,contrast,0.7,0.7914106646499859,0.02010968921389397
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,contrast,0.85,0.7953086515973803,0.018738574040219377
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,contrast,1.15,0.7965357051886905,0.012797074954296161
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,123,contrast,1.3,0.7869602553721905,0.011425959780621572
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,brightness,0.7,0.7343698811303019,0.005484460694698354
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,brightness,0.85,0.7194525898379411,0.008226691042047532
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,brightness,1.0,0.7155951523122105,0.012340036563071298
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,brightness,1.15,0.7168436825527388,0.013711151736745886
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,brightness,1.3,0.6930699338367956,0.014625228519195612
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,contrast,0.7,0.7137875443393187,0.02010968921389397
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,contrast,0.85,0.711132830695244,0.013711151736745886
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,contrast,1.15,0.713043841210898,0.010054844606946984
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,42,contrast,1.3,0.7131310418237893,0.006855575868372943
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,brightness,0.7,0.7947845708178685,0.0018281535648994515
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,brightness,0.85,0.8124758984314524,0.006398537477148081
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,brightness,1.0,0.7911180000416911,0.007312614259597806
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,brightness,1.15,0.7865702901513174,0.009597806215722121
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,brightness,1.3,0.7657142868615294,0.030621572212065813
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,contrast,0.7,0.7968459204763602,0.012797074954296161
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,contrast,0.85,0.7902361648637426,0.011425959780621572
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,contrast,1.15,0.7778543635626651,0.007312614259597806
+resnet18_radiograph_aug,ResNet18 pretrained + augmentation,456,contrast,1.3,0.7725827231641251,0.007312614259597806
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,brightness,0.7,0.7460725130011928,0.004570383912248629
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,brightness,0.85,0.7537306362182011,0.004113345521023766
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,brightness,1.0,0.7482860185932991,0.003656307129798903
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,brightness,1.15,0.7364942569451529,0.015996343692870202
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,brightness,1.3,0.6856261192231781,0.07038391224862889
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,contrast,0.7,0.7464124400302976,0.012340036563071298
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,contrast,0.85,0.7466158278314029,0.006855575868372943
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,contrast,1.15,0.7408923764213691,0.003656307129798903
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",123,contrast,1.3,0.7308889566868118,0.003656307129798903
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,brightness,0.7,0.7394586712835216,0.015539305301645339
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,brightness,0.85,0.7323461603499329,0.021480804387568556
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,brightness,1.0,0.732918463484954,0.01782449725776965
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,brightness,1.15,0.6960494106911987,0.0370201096892139
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,brightness,1.3,0.6212665876943602,0.09780621572212066
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,contrast,0.7,0.7196065312581245,0.03016453382084095
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,contrast,0.85,0.7263185441803198,0.021937842778793418
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,contrast,1.15,0.7344642350304865,0.014625228519195612
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",42,contrast,1.3,0.7273852741217244,0.015082266910420476
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,brightness,0.7,0.8209736503029743,0.0031992687385740404
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,brightness,0.85,0.8138119006621051,0.004113345521023766
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,brightness,1.0,0.8100740853940162,0.004570383912248629
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,brightness,1.15,0.7900771400794778,0.018738574040219377
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,brightness,1.3,0.7222381473773667,0.06444241316270567
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,contrast,0.7,0.8131572002987867,0.009597806215722121
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,contrast,0.85,0.8079955065914698,0.006398537477148081
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,contrast,1.15,0.7962154718204518,0.004570383912248629
+resnet18_radiograph_clahe_aug,"ResNet18 pretrained + CLAHE, augmentation",456,contrast,1.3,0.7752450653261231,0.0031992687385740404

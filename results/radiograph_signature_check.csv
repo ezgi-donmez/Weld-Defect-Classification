@@ -1,0 +1,2 @@
+radiographs,patches,cv accuracy (mean),cv accuracy (std),majority guess
+12,4166,0.606,0.011,0.196

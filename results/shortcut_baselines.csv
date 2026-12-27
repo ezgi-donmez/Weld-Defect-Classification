@@ -1,0 +1,5 @@
+model,split,test accuracy,test macro-F1
+majority class,radiograph,0.223,0.091
+intensity statistics + logistic regression,radiograph,0.337,0.339
+majority class,patch,0.223,0.091
+intensity statistics + logistic regression,patch,0.459,0.456

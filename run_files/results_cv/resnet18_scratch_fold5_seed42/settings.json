@@ -1,0 +1,11 @@
+{
+  "name": "resnet18_scratch",
+  "model": "resnet18_scratch",
+  "standardize": false,
+  "fold": 5,
+  "seed": 42,
+  "best_epoch": 25,
+  "best_val_macro_f1": 0.9070304547968631,
+  "epochs_trained": 32,
+  "minutes": 14.3
+}

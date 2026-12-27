@@ -1,0 +1,5 @@
+configuration,compared with,split,subset,metric,seeds,mean difference,95% CI,seeds better
+ResNet18 from scratch,Small CNN,radiograph,test,macro_f1,3,-0.0441,"[-0.078, -0.010]",0/3
+ResNet18 pretrained,ResNet18 from scratch,radiograph,test,macro_f1,3,0.0476,"[-0.042, +0.137]",3/3
+ResNet18 from scratch,Small CNN,patch,test,macro_f1,3,0.0039,"[-0.003, +0.011]",3/3
+ResNet18 pretrained,ResNet18 from scratch,patch,test,macro_f1,3,0.001,"[-0.001, +0.003]",3/3

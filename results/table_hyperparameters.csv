@@ -1,0 +1,5 @@
+configuration,fine-tune lr,seeds,val macro-F1,test macro-F1,test CR F1,best epoch (mean),epochs trained (mean),minutes (mean)
+ResNet18 pretrained + fine-tune lr 1e-03,1e-03,3,0.970 ± 0.002,0.777 ± 0.042,0.586,11.0,18.0,8.9
+ResNet18 pretrained,1e-04,3,0.938 ± 0.025,0.768 ± 0.023,0.557,18.7,25.7,13.2
+ResNet18 pretrained + fine-tune lr 1e-05,1e-05,3,0.893 ± 0.009,0.746 ± 0.007,0.532,18.0,25.0,12.6
+ResNet18 pretrained + frozen backbone,none (frozen),3,0.792 ± 0.006,0.705 ± 0.008,0.451,9.3,16.3,5.5

@@ -1,0 +1,11 @@
+{
+  "name": "resnet18_std",
+  "model": "resnet18",
+  "standardize": true,
+  "fold": 3,
+  "seed": 42,
+  "best_epoch": 4,
+  "best_val_macro_f1": 0.8926913093687125,
+  "epochs_trained": 11,
+  "minutes": 4.2
+}

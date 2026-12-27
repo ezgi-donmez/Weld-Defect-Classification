@@ -1,0 +1,4 @@
+model,radiograph split macro-F1,patch split macro-F1,leakage gap,radiograph split accuracy,patch split accuracy
+Small CNN,0.765,0.993,0.229,0.812,0.994
+ResNet18 from scratch,0.721,0.997,0.277,0.785,0.997
+ResNet18 pretrained,0.768,0.998,0.23,0.822,0.998

@@ -1,0 +1,9 @@
+radiograph,patches,classes,Small CNN accuracy,Small CNN missed defects,ResNet18 pretrained accuracy,ResNet18 pretrained missed defects,ResNet18 pretrained + fine-tune lr 1e-03 accuracy,ResNet18 pretrained + fine-tune lr 1e-03 missed defects
+RRT-101R,461,LP ND,0.741 ± 0.048,0.033,0.986 ± 0.010,0.003,0.995 ± 0.003,0.003
+RRT-102R,903,LP PO ND,0.840 ± 0.019,0.033,0.982 ± 0.007,0.012,0.984 ± 0.008,0.008
+RRT-105R,235,LP ND,0.840 ± 0.096,0.000,0.996 ± 0.007,0.000,0.972 ± 0.015,0.000
+RRT-23R,440,LP ND,0.810 ± 0.057,0.008,0.983 ± 0.012,0.012,0.995 ± 0.006,0.003
+RRT-24R,295,CR ND,0.906 ± 0.005,0.016,0.973 ± 0.014,0.017,0.981 ± 0.012,0.014
+RRT-31R,660,PO ND,0.983 ± 0.012,0.000,1.000 ± 0.000,0.000,0.998 ± 0.003,0.001
+RRT-97R,115,LP,0.554 ± 0.113,0.075,0.948 ± 0.038,0.029,0.933 ± 0.071,0.014
+bam5,463,LP PO CR,0.716 ± 0.024,0.001,0.704 ± 0.147,0.000,0.880 ± 0.036,0.001

@@ -1,0 +1,13 @@
+model,class,precision,recall,f1
+Small CNN,LP,0.6741,0.6426,0.6571
+Small CNN,PO,0.9459,0.9387,0.9419
+Small CNN,CR,0.5028,0.509,0.5035
+Small CNN,ND,0.9321,0.9821,0.9564
+ResNet18 baseline (lr 1e-4),LP,0.8132,0.445,0.5735
+ResNet18 baseline (lr 1e-4),PO,0.9567,0.9965,0.9762
+ResNet18 baseline (lr 1e-4),CR,0.473,0.6772,0.5567
+ResNet18 baseline (lr 1e-4),ND,0.9372,0.9982,0.9667
+ResNet18 selected (lr 1e-3),LP,0.8691,0.4855,0.6083
+ResNet18 selected (lr 1e-3),PO,0.9694,0.9839,0.9766
+ResNet18 selected (lr 1e-3),CR,0.5084,0.7021,0.586
+ResNet18 selected (lr 1e-3),ND,0.883,1.0,0.9378

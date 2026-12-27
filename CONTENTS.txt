@@ -1,0 +1,24 @@
+CS 566 term project: supplementary material
+Weld Defect Classification on Radiographic Images (Ezgi Donmez, Mehmet Adar Keser)
+
+CS566_Final_Report_Weld_Defect_Classification.pdf: the report
+README.md        contents, what is on Google Drive, how to check the results, how to repeat the experiments
+code/            data audit, deduplication and splits
+notebooks/       01_train.ipynb: all training code, analysis, tables and figures, with the training log
+                 02_cross_validation.ipynb: cross-validation over all 29 radiographs, with the training log
+audit/           audit log, notes, films per split, list of the 21,964 images with both splits
+run_files/       settings, training history and predictions of all 59 runs
+results/         metrics of all 39 runs and all analysis tables
+results_cv/      cross-validation: scores, per-radiograph tables and all predictions
+report_checks/   scripts for the figures and for the numbers in the report that are not in the notebook,
+                 with the saved test predictions that they use
+
+The raw images are not included because of their size. They come from the public RIAWELC release (see README.md).
+
+Google Drive folder (anyone with the link can view and download):
+https://drive.google.com/drive/folders/1DBdUsoXAfzTcocl7NAN5GcUR5Aktqv5j
+
+riawelc_clean.zip         cleaned version of the raw images: 21,964 unique images, used for training
+results/, results_cv/     all 59 runs with settings, history, predictions and trained weights
+analysis/, analysis_cv/   all tables and figures
+results_v1/               four pilot runs
