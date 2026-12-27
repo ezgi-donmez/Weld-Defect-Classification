@@ -1,4 +1,4 @@
-# Supplementary material: Weld Defect Classification on Radiographic Images
+# Weld Defect Classification on Radiographic Images
 
 CS 566 Introduction to Deep Learning, Fall 2026, Özyeğin University
 Ezgi Dönmez and Mehmet Adar Keser
